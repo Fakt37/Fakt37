@@ -1,42 +1,27 @@
-# Andrey Semerikov
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Andrey Semerikov, AI Engineer and AI Builder"></picture>
 
-**AI Engineer / AI Builder.** I turn business problems into working products: design the system, build the first version with AI agents and take it to production.
+I dig into the problem, design the system, build the first version with AI agents and take it to production.
 
-[Telegram](https://t.me/fakt37) · [Email](mailto:fakt37@gmail.com) · Remote
+[Telegram](https://t.me/fakt37) &nbsp;·&nbsp; [Email](mailto:fakt37@gmail.com) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@psalab_canbus)
 
-## What I do
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="500+ tasks closed with agents in 2026, 69 MCP tools, 9 agent roles, 581 API operations"></picture>
 
-- **AI engineering.** AI harnesses for teams, agent skills, MCP servers, RAG and evals.
-- **Zero to one.** From an idea to a product in production, with releases, monitoring and billing.
-- **System design.** Architecture, data models, access control and integrations.
+### Products
 
-## Selected work
+<p>
+<a href="https://loreon.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loreon-dark.svg"><img src="assets/loreon-light.svg" width="32.6%" alt="Loreon: production tracking and video archive for US studios"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gemboard-dark.svg"><img src="assets/gemboard-light.svg" width="32.6%" alt="Gemboard: B2B SaaS for teamwork"></picture>
+<a href="https://psalab.ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/psalab-dark.svg"><img src="assets/psalab-light.svg" width="32.6%" alt="PSA LAB: my own product for Citroen and Peugeot cars"></picture></a>
+</p>
 
-Most of my code lives in private repositories, so here is what is behind them.
+<sub>The code of these products lives in private repositories.</sub>
 
-### [Loreon](https://loreon.io): production tracking and video archive for US studios
+### What I do
 
-- Built semantic video search that returns a clip fragment with a timecode.
-- Develop the MCP server that lets a client's agent run productions and search the archive.
-- Moved the API from GraphQL to typed oRPC procedures.
+**AI engineering.** AI harnesses for teams, agent skills, MCP servers, RAG and evals.<br>**Zero to one.** From an idea to a product with releases, monitoring and billing.<br>**System design.** Architecture, data models, access control and integrations.
 
-### Gemboard: B2B SaaS for teamwork
+### Stack
 
-- Led the architecture and a team of 3 developers: documents, chat, task tracker, billing.
-- Built an MCP server with 69 tools and OAuth 2.1/OIDC.
-- Closed 500+ tasks in 2026 working with AI agents.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="AI: Claude Code, Codex, MCP, RAG, Evals, Gemini, TwelveLabs. Product: TypeScript, Node.js, React, Next.js, GraphQL, PostgreSQL, Redis. Platform: Docker, GitHub Actions, Temporal, Vitest, Kotlin, Android, ESP32"></picture>
 
-### [PSA LAB](https://psalab.ru): my own product for Citroen and Peugeot cars
-
-- A board that reads vehicle data, its firmware, a line of Android apps and a website with payments.
-- Built with my own AI harness: a CLI, skills and 9 agent roles. About 900 tasks closed.
-- [Video on YouTube](https://www.youtube.com/@psalab_canbus)
-
-## Stack
-
-**AI:** Claude Code, Codex, MCP, RAG, Evals, Gemini API, TwelveLabs<br>
-**Product:** TypeScript, Node.js, React, Next.js, GraphQL, PostgreSQL, Redis, Temporal<br>
-**Infrastructure:** Docker, GitHub Actions, Playwright, Vitest<br>
-**Mobile and hardware:** Kotlin, Android, C++, ESP32
-
-Languages: Russian (native), English (reading and writing for work)
+<sub>Russian (native), English (reading and writing for work)</sub>
